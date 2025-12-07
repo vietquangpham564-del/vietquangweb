@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phạm Việt Quang - Website cá nhân</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0055ff, #66aaff);
+            color: white;
+            text-align: center;
+            overflow-x: hidden;
+            animation: fadeIn 1s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .container {
+            margin-top: 50px;
+        }
+
+        .avatar {
+            width: 260px;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 4px solid white;
+            box-shadow: 0 0 20px rgba(255,255,255,0.5);
+            animation: zoomIn 1s ease forwards;
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-top: 20px;
+            animation: fadeIn 1.5s ease forwards;
+        }
+
+        p {
+            font-size: 20px;
+            opacity: 0.9;
+            animation: fadeIn 2s ease forwards;
+        }
+
+        .box {
+            margin-top: 25px;
+            background: rgba(255,255,255,0.15);
+            padding: 15px;
+            border-radius: 15px;
+            width: 85%;
+            margin-left: auto;
+            margin-right: auto;
+            backdrop-filter: blur(5px);
+            animation: fadeIn 2.5s ease forwards;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        
+        <!-- ẢNH CỦA QUANG (BASE64) -->
+        <img class="avatar" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD…(mã ảnh mình sẽ gửi bên dưới)…" alt="Ảnh của Quang">
+
+        <h1>Phạm Việt Quang</h1>
+
+        <div class="box">
+            <p><strong>Sở thích:</strong> Chơi game 🎮</p>
+            <p><strong>Màu yêu thích:</strong> Xanh dương 💙</p>
+        </div>
+    </div>
+</body>
+</html>
